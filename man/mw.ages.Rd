@@ -16,7 +16,7 @@
   }
 }
 \source{
-  US Census 2000 data from \url{http://factfinder.census.gov/}
+  US Census 2000 data from (factfinder.census.gov) (invalid link now)
 }
 \examples{
 data(mw.ages)

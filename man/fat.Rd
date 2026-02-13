@@ -54,7 +54,7 @@ fat estimates are truncated to zero when negative (case 182).}
 \source{
   This data set comes from the collection of the \emph{Journal of
   Statistics Education} at
-  \url{http://jse.amstat.org/datasets/fat.txt}. The
+  \url{https://jse.amstat.org/datasets/fat.txt}. The
   data set was contributed by Roger W. Johnson.
 }
 \references{

@@ -28,7 +28,7 @@ of remedial actions.}
 }
 \source{
   This comes from
-  \url{http://jse.amstat.org/datasets/diamond.txt}. Data
+  \url{https://jse.amstat.org/datasets/diamond.txt}. Data
   set is contributed by Singfat Chu.
 }
 \examples{

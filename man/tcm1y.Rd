@@ -15,7 +15,7 @@
 \source{
   From the tcm data set in the tseries package. Given here for
   convenience only. They reference
-  \url{https://www.federalreserve.gov/Releases/H15/data.htm}.
+  https://www.federalreserve.gov/Releases/H15/data.htm (not active anymore).
 }
 \examples{
 data(tcm1y)

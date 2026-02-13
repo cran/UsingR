@@ -25,7 +25,7 @@
 }
 \source{
   This data was submitted to \emph{The Journal of Statistical Education}
-  by James J. Cochran, \url{http://jse.amstat.org/v10n2/datasets.cochran.html}.
+  by James J. Cochran, jse.amstat.org/v10n2/datasets.cochran.html.
 }
 \examples{
 data(MLBattend)

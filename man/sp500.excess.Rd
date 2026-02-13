@@ -1,9 +1,9 @@
 \name{sp500.excess}
 \alias{sp500.excess}
 \docType{data}
-\title{ Excess returns of S\&P 500 }
+\title{ Excess returns of S&P 500 }
 \description{
-	Excess returns of S\&P 500. These are defined as the
+	Excess returns of S&P 500. These are defined as the
 	difference between the series and some riskless asset.
 }
 \usage{data(sp500.excess)}

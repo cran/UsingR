@@ -25,7 +25,7 @@
     \item{ed}{mother's education 0= less than 8th grade,
       1 = 8th -12th grade - did not graduate,
       2= HS graduate--no other schooling , 3= HS+trade,
-      4=HS+some college 5= College graduate, 6\&7 Trade school HS
+      4=HS+some college 5= College graduate, 6&7 Trade school HS
       unclear, 9=unknown
     }
     \item{ht}{mother's height in inches to the last completed inch
@@ -38,7 +38,7 @@
     \item{dwt }{father's weight coding same as for mother's weight}
     \item{marital}{ 1=married, 2= legally separated, 3= divorced,
       4=widowed, 5=never married}
-    \item{inc}{family yearly income in \$2500 increments 0 = under 2500,
+    \item{inc}{family yearly income in $2500 increments 0 = under 2500,
       1=2500-4999, ..., 8= 12,500-14,999, 9=15000+,
       98=unknown, 99=not asked}
     \item{smoke}{does mother smoke? 0=never, 1= smokes now,

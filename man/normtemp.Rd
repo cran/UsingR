@@ -23,7 +23,7 @@
 \source{
   This data set was contributed by Allen L. Shoemaker to the
   \emph{Journal of Statistics Education},
-  \url{http://jse.amstat.org/datasets/normtemp.txt}.
+  \url{https://jse.amstat.org/datasets/normtemp.txt}.
 }
 \references{
   Data set is simulated from values contained in

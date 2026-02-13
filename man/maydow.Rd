@@ -24,7 +24,7 @@
 }
 \source{
   The DJIA data was taken from https://finance.yahoo.com the temperature data from
-  \url{https://www.noaa.gov}.
+  https://www.noaa.gov.
 }
 \examples{
 data(maydow)

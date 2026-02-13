@@ -19,8 +19,8 @@
   Found at https://legacy.bas.ac.uk/met/jds/ozone/data/ZNOZ.DAT, now off-line.
 }
 \references{
-  See \url{https://www.meteohistory.org/2004proceedings1.1/pdfs/11christie.pdf}
-  for a discussion of data collection and the Ozone hole.
+  This page meteohistory.org/2004proceedings1.1/pdfs/11christie.pdf
+  held a discussion of data collection and the Ozone hole.
 }
 \examples{
 data(ozonemonthly)

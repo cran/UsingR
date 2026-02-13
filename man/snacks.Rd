@@ -11,7 +11,7 @@ Snack data from the USDA
 }
 
 \source{
-This data came from the SR26 data set found at \url{http://www.ars.usda.gov/Services/docs.htm?docid=8964}.
+This data came from the SR26 data set found at www.ars.usda.gov/Services/docs.htm?docid=8964 (link no longer found).
 }
 \examples{
 data(snacks)

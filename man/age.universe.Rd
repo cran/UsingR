@@ -30,7 +30,7 @@
   https://case.edu/pubaff/univcomm/2003/1-03/kraussuniverse.html (now off-line),
   \url{https://www.astro.ucla.edu/~wright/age.html},
   http://www.lhup.edu/~dsimanek/cutting/ageuniv.htm (now off-line), and
-  \url{https://map.gsfc.nasa.gov/m_uni/uni_101age.html}.
+  \url{https://science.nasa.gov/mission/wmap/wmap-overview/}.
 
 }
 \examples{

@@ -10,8 +10,8 @@
   A factor with levels \code{clear},\code{partly.cloudy} and \code{cloudy}.
 }
 \source{
-  This type of data, and much more, is available from
-  \url{https://www.noaa.gov}.
+  This type of data, and much more, is (was) available from
+  https://www.noaa.gov.
 }
 \examples{
 data(central.park.cloud)

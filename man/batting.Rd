@@ -8,7 +8,7 @@
   percentages, and other statistics of interest to baseball fans. The
   data only contains players with more than 100 atbats for a team in the
   year. The data is excerpted with permission from the Lahman baseball
-  database at \url{http://www.seanlahman.com/}.
+  database at www.seanlahman.com/ (no long accessible).
 
 }
 \usage{data(batting)}
@@ -44,13 +44,13 @@
 \details{
   Baseball fans are \dQuote{statistics} crazy. They love to talk about things
   like RBIs, BAs and OBPs. In order to do so, they need the
-  numbers. This data comes from the Lahman baseball
-  database at \url{http://www.seanlahman.com/}. The complete dataset
+  numbers. This data came from the Lahman baseball
+  database at www.seanlahman.com/. The complete dataset
   includes data for all of baseball not just the year 2002 presented here.
 
 }
 \source{
-   Lahman baseball database, \url{http://www.seanlahman.com/)}
+   Lahman baseball database, www.seanlahman.com
 }
 \references{
   In addition to the data set above, the book

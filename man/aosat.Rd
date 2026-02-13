@@ -10,15 +10,15 @@
 \format{
   The format is: first column is date in years with fraction to indicate
   month. The second column is the measurement.
-  
+
 }
 \details{
    This site http://jisao.washington.edu/ao/ had more details on the
   importance of this time series.
 }
 \source{
-  This data came from the file AO\_SATindex\_JFM\_Jan1851March1997.ascii at
-  http://www.atmos.colostate.edu/ao/Data/ao\_index.html
+  This data came from the file AO_SATindex_JFM_Jan1851March1997.ascii at
+  http://www.atmos.colostate.edu/ao/Data/ao_index.html
 }
 \examples{
 data(aosat)
